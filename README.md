@@ -6,6 +6,7 @@ Ein gemeinsames Repository für eigenständige App-Websites. Jede App hat ihre e
 - **Doppelpfad-Website:** https://schobebro.github.io/doppelpfad/
 - **Claret-Website:** https://schobebro.github.io/claret/
 - **Health-Export-Website:** https://schobebro.github.io/health-export/ (Veröffentlichung vorbereitet)
+- **Flaneur-Berlin-Website:** https://schobebro.github.io/flaneur-berlin/ (Veröffentlichung vorbereitet)
 - `https://schobebro.github.io/` leitet direkt zu Übergabe weiter.
 - Weitere Websites werden unabhängig unter `/app-name/` ergänzt.
 
@@ -146,6 +147,25 @@ in die [Betriebsnotizen](apps/health-export/LEGAL-NOTES.md).
 Ein Merge dieses Standes nach `main` veröffentlicht über den vorhandenen
 Pages-Workflow. Bis zu Freigabe, Deploy und Live-Abnahme sind die Zieladressen
 nur vorbereitet; lokale Builds belegen keine Veröffentlichung.
+
+## Aktueller Stand: Flaneur: Berlin
+
+Fünf deutsche Seiten unter `/flaneur-berlin/` für die kostenlose iPhone-App
+mit 16 Kiez-Spaziergängen und Audioguide. `status: published` bereitet die
+Veröffentlichung vor; erst der Merge nach `main` veröffentlicht. Die App ist
+noch nicht im App Store verfügbar; es gibt keinen Download-Button.
+Betreiberangaben sind eine Kopie der Health-Export-Konfiguration
+(nur Standdatum neu). Die Datenschutzseite entspricht dem Label
+„Keine Daten erfasst“: Standort nur auf dem Gerät, Fortschritt lokal,
+kein Konto, keine Analyse, kein eigener Server.
+
+- Support: https://schobebro.github.io/flaneur-berlin/support.html
+- Datenschutz: https://schobebro.github.io/flaneur-berlin/privacy.html
+
+[Gestaltung und Icon](apps/flaneur-berlin/BRAND.md) ·
+[Grundlage der Texte](apps/flaneur-berlin/LEGAL-NOTES.md) ·
+[Veröffentlichung und Live-Abnahme](apps/flaneur-berlin/PUBLISHING.md) ·
+[Prüfnachweis](apps/flaneur-berlin/VERIFICATION.md)
 
 ## Weitere App hinzufügen
 

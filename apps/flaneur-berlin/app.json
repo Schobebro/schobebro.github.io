@@ -1,0 +1,11 @@
+{
+  "slug": "flaneur-berlin",
+  "name": "Flaneur: Berlin",
+  "description": "16 Spaziergänge durch Berliner Kieze mit Karte, Geschichten und Audioguide. Kostenlos, ohne Konto, ohne Tracking.",
+  "status": "published",
+  "files": [
+    "styles.css",
+    "assets/app-icon.png",
+    ".nojekyll"
+  ]
+}
